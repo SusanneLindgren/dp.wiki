@@ -1,4 +1,4 @@
-* Spara lista av estimararer
+* Spara lista av estimerarer
 * Skicka list vid inloggning/utloggning enligt diagram.
 * Röstning
 * Felfall vid inloggning
